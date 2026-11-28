@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: uFWx8O2oGYr060uZOCRJUPYaR31tgU+Bcgl1v0dJbOw=
+
+Name: res/xml/power_profile.xml
+SHA-256-Digest: tccbrCr05Rai56uwiVOq60nrP5Y5UrYpxifpSJZiC/o=
+
+Name: resources.arsc
+SHA-256-Digest: CAcVmWCuUHcEbAV92KYXZ1glqcaQoMZ16BMj/B2874A=
+
